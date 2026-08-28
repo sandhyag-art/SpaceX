@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SpaceX</title>
+
+    <style>
+
+        /* =========================
+           RESET
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        /* =========================
+           NAVBAR
+        ========================= */
+
+        .navbar {
+            height: 100px;
+            background-color: black;
+
+            position: sticky;
+            top: 0;
+
+            z-index: 10;
+        }
+
+        .head {
+            height: 100%;
+
+            display: flex;
+            align-items: center;
+
+            gap: 30px;
+
+            padding: 0 40px;
+        }
+
+        .head > img {
+            width: 180px;
+            height: auto;
+        }
+
+        .main-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .right-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+
+            margin-left: auto;
+        }
+
+        .head a {
+            font-family: Jost, sans-serif;
+
+            font-size: small;
+            font-weight: 700;
+
+            text-decoration: none;
+
+            color: white;
+        }
+
+        .right-links a {
+            color: rgb(153, 153, 139);
+        }
+
+        .right-links a:hover {
+            color: white;
+        }
+
+
+        /* =========================
+           BANNER
+        ========================= */
+
+        section > img {
+            width: 100%;
+            display: block;
+        }
+
+
+        /* =========================
+           TRENDING
+        ========================= */
+
+        .space1 {
+            width: 100%;
+            height: 200px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+        /* =========================
+           PRODUCTS CONTAINER
+        ========================= */
+
+        .parent1 {
+            width: 100%;
+
+            display: flex;
+
+            gap: 20px;
+
+            padding: 20px;
+        }
+
+
+        /* =========================
+           PRODUCT BOXES
+        ========================= */
+
+        .child1,
+        .child2,
+        .child3 {
+            flex: 1;
+            min-width: 0;
+        }
+
+
+        /* =========================
+           IMAGE CONTAINER
+        ========================= */
+
+        .product-image {
+            width: 100%;
+
+            aspect-ratio: 1 / 1;
+
+            overflow: hidden;
+
+            position: relative;
+
+            background-size: contain;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+
+        /* =========================
+           PRODUCT IMAGE
+        ========================= */
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+
+            display: block;
+
+            object-fit: contain;
+
+            transition: opacity 0.3s ease;
+        }
+
+
+        /* =========================
+           HOVER EFFECT
+        ========================= */
+
+        .product-image:hover img {
+            opacity: 0;
+        }
+
+
+        /* =========================
+           PRODUCT 1 BACKGROUND
+        ========================= */
+
+        .product1 {
+            background-image: url(
+                "https://shop.spacex.com/cdn/shop/files/Unisex_Starship_StarlinkV3_Deployment_T-shirt_Front_Black_600x.png?v=1784935265"
+            );
+        }
+
+
+        /* =========================
+           PRODUCT 2 BACKGROUND
+        ========================= */
+
+        .product2 {
+            background-image: url(
+                "https://shop.spacex.com/cdn/shop/files/Unisex_KardashevScale_T-shirt_Black_Back_600x.png?v=1784206550"
+            );
+        }
+
+
+        /* =========================
+           PRODUCT 3 BACKGROUND
+        ========================= */
+
+        .product3 {
+            background-image: url(
+                "https://shop.spacex.com/cdn/shop/files/Unisex_Starship_Schematic_T-shirt_Front_Black_600x.png?v=1784206638"
+            );
+        }
+         .product8 {
+            background-image: url(
+                "https://shop.spacex.com/collections/trending/products/unisex-starship-heatshield-pullover-hoodie"
+            );
+        }
+
+        /* =========================
+           PRODUCT TEXT
+        ========================= */
+
+        .child1 p,
+        .child2 p,
+        .child3 p {
+
+            margin-top: 10px;
+
+            line-height: 1.4;
+        }
+        .space2 button{
+            width: 160px;
+            padding: 10px;
+             background-color: black;
+             color: white;
+        }
+        .space2 button:hover {
+    background-color: white;
+    color: black;
+}
+
+.foot {
+    background-color: black;
+    height: 200px;
+    width: 100%;
+    
+}
+
+.containerfoot {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.containerfoot a {
+    text-decoration: none;
+    color: rgb(239, 227, 227);
+}
+
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =================================
+         NAVBAR
+    ================================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="head">
+
+                <!-- LOGO -->
+
+                <img
+                    src="space.png"
+                    alt="SpaceX Logo"
+                >
+
+
+                <!-- MAIN LINKS -->
+
+                <div class="main-links">
+
+                    <a href="">MEN</a>
+
+                    <a href="">WOMEN</a>
+
+                    <a href="">KIDS</a>
+
+                    <a href="">ACCESSORIES</a>
+
+                    <a href="">FLIGHT SHIRTS</a>
+
+                </div>
+
+
+                <!-- RIGHT LINKS -->
+
+                <div class="right-links">
+
+                    <a href="">ACCOUNT</a>
+
+                    <a href="">SEARCH</a>
+
+                    <a href="">CART (0)</a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <main>
+
+
+        <!-- =================================
+             BANNER
+        ================================== -->
+
+        <section>
+
+            <img
+                src="Banner.webp"
+                alt="SpaceX Image"
+            >
+
+        </section>
+
+
+
+        <!-- =================================
+             TRENDING
+        ================================== -->
+
+        <section class="space1">
+
+            <h1>TRENDING</h1>
+
+        </section>
+
+
+
+        <!-- =================================
+             PRODUCTS
+        ================================== -->
+
+        <div class="parent1">
+
+
+            <!-- =================================
+                 PRODUCT 1
+            ================================== -->
+
+            <div class="child1">
+
+                <div class="product-image product1">
+
+                    <img
+                        src="https://shop.spacex.com/cdn/shop/files/Unisex_Starship_StarlinkV3_Deployment_T-shirt_Back_Black_600x.png?v=1784935261"
+                        alt="Unisex Starship Milestone Starlink V3 Deployment T-Shirt"
+                    >
+
+                </div>
+
+                <p>
+                    UNISEX STARSHIP MILESTONE STARLINK V3 DEPLOYMENT T-SHIRT
+                </p>
+
+                <p>
+                    $35.00
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================
+                 PRODUCT 2
+            ================================== -->
+
+            <div class="child2">
+
+                <div class="product-image product2">
+
+                    <img
+                        src="https://shop.spacex.com/cdn/shop/files/Unisex_KardashevScale_T-shirt_Black_Front_600x.png?v=1784206549"
+                        alt="Premium Unisex SpaceX Kardashev Scale T-Shirt"
+                    >
+
+                </div>
+
+                <p>
+                    PREMIUM UNISEX SPACEX KARDASHEV SCALE T-SHIRT
+                </p>
+
+                <p>
+                    $45.00
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================
+                 PRODUCT 3
+            ================================== -->
+
+            <div class="child3">
+
+                <div class="product-image product3">
+
+                    <img
+                        src="https://shop.spacex.com/cdn/shop/files/Unisex_Starship_Schematic_T-shirt_Back_Black_600x.png?v=1784206637"
+                        alt="Unisex Starship Schematic T-Shirt"
+                    >
+
+                </div>
+
+                <p>
+                    UNISEX STARSHIP SCHEMATIC T-SHIRT
+                </p>
+
+                <p>
+                    $35.00
+                </p>
+
+            </div>
+
+
+        </div>
+
+        
+        <div class="parent1">
+
+
+            <!-- =================================
+                 PRODUCT 4
+            ================================== -->
+
+            <div class="child4">
+
+                <div class="product-image product1">
+
+                    <img
+                        src="https://shop.spacex.com/cdn/shop/files/StarshipSchematic_T-shirt_Womens_Back_Pink_600x.png?v=1784206675"
+                        alt="Unisex Starship Milestone Starlink V3 Deployment T-Shirt"
+                    >
+
+                </div>
+
+                <p>
+                    UNISEX STARSHIP MILESTONE STARLINK V3 DEPLOYMENT T-SHIRT
+                </p>
+
+                <p>
+                    $35.00
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================
+                 PRODUCT 5
+            ================================== -->
+
+            <div class="child5">
+
+                <div class="product-image product2">
+
+                    <img
+                        src="https://shop.spacex.com/cdn/shop/files/Starship_Starlink_V3_Deployment_Mission_Patch_600x.png?v=1784935180"
+                        alt="Premium Unisex SpaceX Kardashev Scale T-Shirt"
+                    >
+
+                </div>
+
+                <p>
+                    PREMIUM UNISEX SPACEX KARDASHEV SCALE T-SHIRT
+                </p>
+
+                <p>
+                    $45.00
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================
+                 PRODUCT 6
+            ================================== -->
+
+            <div class="child6">
+
+                <div class="product-image product3">
+
+                    <img
+                        src="https://shop.spacex.com/cdn/shop/files/SPCX_Liftoff_T-shirt_Back_Unisex_Black_600x.png?v=1781270202"
+                        alt="Unisex Starship Schematic T-Shirt"
+                    >
+
+                </div>
+
+                <p>
+                    UNISEX STARSHIP SCHEMATIC T-SHIRT
+                </p>
+
+                <p>
+                    $35.00
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+   
+        <div class="parent1">
+
+
+            <!-- =================================
+                 PRODUCT 7
+            ================================== -->
+
+            <div class="child7">
+
+                <div class="product-image product1">
+
+                    <img
+                        src="https://shop.spacex.com/cdn/shop/files/Arcadia_Backpack_3-4_view_00e652d4-31d8-4a1c-aa2c-104247bf7390_600x.png?v=1767659286"
+                        alt="Unisex Starship Milestone Starlink V3 Deployment T-Shirt"
+                    >
+
+                </div>
+
+                <p>
+                    UNISEX STARSHIP MILESTONE STARLINK V3 DEPLOYMENT T-SHIRT
+                </p>
+
+                <p>
+                    $35.00
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================
+                 PRODUCT 8
+            ================================== -->
+
+            <div class="child8">
+
+                <div class="product-image product8">
+
+                    <img
+                        src="https://shop.spacex.com/cdn/shop/products/HEATSHIELD_HOODIE_MENS_MEDIUM_BACK_600x.png?v=1689021321"
+                        alt="Premium Unisex SpaceX Kardashev Scale T-Shirt"
+                    >
+
+                </div>
+
+                <p>
+                    PREMIUM UNISEX SPACEX KARDASHEV SCALE T-SHIRT
+                </p>
+
+                <p>
+                    $45.00
+                </p>
+
+            </div>
+
+
+
+            <!-- =================================
+                 PRODUCT 9
+            ================================== -->
+
+            <div class="child9">
+
+                <div class="product-image product">
+
+                    <img
+                        src="https://shop.spacex.com/cdn/shop/files/Its_Always_Sunny_T-shirt_Front_Black_05e7173a-d201-41f1-99fe-99858f7b0b20_600x.png?v=1775759055"
+                        alt="Unisex Starship Schematic T-Shirt"
+                    >
+
+                </div>
+
+                <p>
+                    UNISEX STARSHIP SCHEMATIC T-SHIRT
+                </p>
+
+                <p>
+                    $35.00
+                </p>
+
+            </div>
+
+
+        </div>
+
+             <section class="space2 space1">
+
+            <button>VIEW ALL TRENDING</button>
+
+        </section>
+
+
+    </main>
+  
+    <footer class="foot">
+        <div class="containerfoot">
+            <a href="">FAQs</a>
+            <a href="">Seach</a>
+            <a href="">Privacy Policy</a>
+            <a href="">Terms & Conditions</a>
+
+        </div>
+   </footer>
+
+</body>
+
+</html>
